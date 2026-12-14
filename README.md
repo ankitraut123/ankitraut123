@@ -1,4 +1,4 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ankit Manoj Raut</h1>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ankit...</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -116,7 +116,7 @@
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=ankitraut123&theme=github-dark&mode=dark" alt="Ankit Manoj Raut's GitHub Stats" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ankitraut123&theme=github-dark&mode=dark" alt="Ankit Raut's GitHub Stats" />
 </p>
 
 <p align="center">
@@ -136,6 +136,6 @@
   </a>
 </p>
 
-<p align="center"><sub>Ankit Manoj Raut · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Thank's for visiting <a href="https://github.com/ankitraut123">-Ankit</a></sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" width="100%" />
